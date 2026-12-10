@@ -1,13 +1,13 @@
 {
  "page": "/Users/shyngysnarseyit/Desktop/Projects/c1/sites/c1-adj-zahlwoerter/gh/lesson/index.html",
- "url": "http://127.0.0.1:5209/lesson/index.html",
- "at": "2026-12-10T13:55:53.862Z",
+ "url": "http://127.0.0.1:5203/lesson/index.html",
+ "at": "2026-12-10T14:05:33.658Z",
  "out": "/Users/shyngysnarseyit/Desktop/Projects/c1/sites/c1-adj-zahlwoerter/gh/lesson/.taste-skill/consistency",
  "widths": [
   {
    "width": 1440,
    "height": 900,
-   "screens": 13,
+   "screens": 12,
    "held": 0,
    "errors": [],
    "findings": [
@@ -16,7 +16,7 @@
      "sev": "FAIL",
      "sel": "section#story",
      "text": "Табличка, которую переписывали три раза",
-     "msg": "the next section shows on the first screen: it starts at 861px on a 900px screen (the hero ends at 736px)",
+     "msg": "the next section shows on the first screen: it starts at 826px on a 900px screen (the hero ends at 736px)",
      "stop": 0,
      "crop": "1440-01-hero-fill.jpg",
      "fix": "let the hero fill the first screen alone (min-height: 100svh, less above it): nothing of the next section on load"
@@ -26,9 +26,9 @@
      "sev": "FAIL",
      "sel": "div.band-wrap > div.band > div.track > span:nth-of-type(1)",
      "text": "einige mehrere viele wenige verschiedene zahlrei",
-     "msg": "cut 77px by the left edge of the screen",
+     "msg": "cut 165px at the left by the overflow of main#top > div.band-wrap",
      "stop": 2,
-     "crop": "1440-14-cut-text.jpg",
+     "crop": "1440-16-cut-text.jpg",
      "fix": "give the text room: no overflow clipping a line, no line past its box"
     },
     {
@@ -36,9 +36,9 @@
      "sev": "FAIL",
      "sel": "div.band-wrap > div.band > div.track > span:nth-of-type(2)",
      "text": "einige mehrere viele wenige verschiedene zahlrei",
-     "msg": "cut 6px by the right edge of the screen",
+     "msg": "1 of 7 lines hidden by the overflow of main#top > div.band-wrap",
      "stop": 2,
-     "crop": "1440-15-cut-text.jpg",
+     "crop": "1440-17-cut-text.jpg",
      "fix": "give the text room: no overflow clipping a line, no line past its box"
     },
     {
@@ -48,7 +48,7 @@
      "text": "Детектор окончания Viele frisch___ Brötchen lieg",
      "msg": "starts \"opacity\" (0.4 s) the moment it is scrolled into view (an IntersectionObserver) on span.fa.on",
      "stop": 6,
-     "crop": "1440-29-scroll-reveal.jpg",
+     "crop": "1440-28-scroll-reveal.jpg",
      "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view"
     },
     {
@@ -64,11 +64,21 @@
     {
      "check": "no-visual",
      "sev": "FAIL",
+     "sel": "section#story",
+     "text": "Табличка, которую переписывали три раза",
+     "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+     "stop": 1,
+     "crop": "1440-12-no-visual.jpg",
+     "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
+    },
+    {
+     "check": "no-visual",
+     "sev": "FAIL",
      "sel": "section#route",
      "text": "Меню гайда",
      "msg": "no picture, effect or mock in this section; a feature section needs a visual",
-     "stop": 2,
-     "crop": "1440-16-no-visual.jpg",
+     "stop": 1,
+     "crop": "1440-13-no-visual.jpg",
      "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
     },
     {
@@ -77,8 +87,8 @@
      "sel": "section#idea",
      "text": "Полу-артикль и прилагательное-трудяга",
      "msg": "no picture, effect or mock in this section; a feature section needs a visual",
-     "stop": 3,
-     "crop": "1440-20-no-visual.jpg",
+     "stop": 2,
+     "crop": "1440-18-no-visual.jpg",
      "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
     },
     {
@@ -87,8 +97,8 @@
      "sel": "section#words",
      "text": "Семь слов на ценниках",
      "msg": "no picture, effect or mock in this section; a feature section needs a visual",
-     "stop": 4,
-     "crop": "1440-23-no-visual.jpg",
+     "stop": 3,
+     "crop": "1440-22-no-visual.jpg",
      "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
     },
     {
@@ -108,7 +118,7 @@
      "text": "Таблица окончаний: четыре полки",
      "msg": "no picture, effect or mock in this section; a feature section needs a visual",
      "stop": 5,
-     "crop": "1440-26-no-visual.jpg",
+     "crop": "1440-25-no-visual.jpg",
      "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
     },
     {
@@ -118,7 +128,7 @@
      "text": "Детектор: какой хвост приклеить",
      "msg": "no picture, effect or mock in this section; a feature section needs a visual",
      "stop": 6,
-     "crop": "1440-30-no-visual.jpg",
+     "crop": "1440-29-no-visual.jpg",
      "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
     },
     {
@@ -128,7 +138,7 @@
      "text": "Пять фраз из жизни",
      "msg": "no picture, effect or mock in this section; a feature section needs a visual",
      "stop": 7,
-     "crop": "1440-34-no-visual.jpg",
+     "crop": "1440-33-no-visual.jpg",
      "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
     },
     {
@@ -137,8 +147,8 @@
      "sel": "section#remember",
      "text": "Как запомнить: три коробки",
      "msg": "no picture, effect or mock in this section; a feature section needs a visual",
-     "stop": 8,
-     "crop": "1440-35-no-visual.jpg",
+     "stop": 7,
+     "crop": "1440-34-no-visual.jpg",
      "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
     },
     {
@@ -147,8 +157,8 @@
      "sel": "section#practice",
      "text": "Упражнение: допеки окончание",
      "msg": "no picture, effect or mock in this section; a feature section needs a visual",
-     "stop": 9,
-     "crop": "1440-37-no-visual.jpg",
+     "stop": 8,
+     "crop": "1440-35-no-visual.jpg",
      "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
     },
     {
@@ -157,8 +167,8 @@
      "sel": "section#quiz",
      "text": "Тест на шесть вопросов",
      "msg": "no picture, effect or mock in this section; a feature section needs a visual",
-     "stop": 10,
-     "crop": "1440-42-no-visual.jpg",
+     "stop": 9,
+     "crop": "1440-40-no-visual.jpg",
      "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
     },
     {
@@ -167,8 +177,8 @@
      "sel": "section#cheat",
      "text": "Шпаргалка на крышке коробки",
      "msg": "no picture, effect or mock in this section; a feature section needs a visual",
-     "stop": 11,
-     "crop": "1440-45-no-visual.jpg",
+     "stop": 10,
+     "crop": "1440-43-no-visual.jpg",
      "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
     },
     {
@@ -177,8 +187,8 @@
      "sel": "main#top > section.outro",
      "text": "Окончания ты уже знаешь. Коробка собрана.",
      "msg": "the closing section is only text: no picture, icon, mock or effect in it",
-     "stop": 12,
-     "crop": "1440-46-text-only.jpg",
+     "stop": 11,
+     "crop": "1440-45-text-only.jpg",
      "fix": "give the section a visual: a photograph that fits, the real icons, or a UI fragment on a ground"
     },
     {
@@ -187,8 +197,8 @@
      "sel": "section#route > div.wrap > div.route",
      "text": "1 Главная идея Полу-артикли и прилагательное в п",
      "msg": "8 cards hold only text: no picture, icon, UI fragment or effect in any of them",
-     "stop": 2,
-     "crop": "1440-17-card-visual.jpg",
+     "stop": 1,
+     "crop": "1440-14-card-visual.jpg",
      "fix": "give the cards a visual: an inset panel with a UI fragment, a photograph or real icons"
     },
     {
@@ -198,7 +208,7 @@
      "text": "Nom. -e м. mehrere kleine Männer ж. mehrere klei",
      "msg": "4 cards hold only text: no picture, icon, UI fragment or effect in any of them",
      "stop": 5,
-     "crop": "1440-27-card-visual.jpg",
+     "crop": "1440-26-card-visual.jpg",
      "fix": "give the cards a visual: an inset panel with a UI fragment, a photograph or real icons"
     },
     {
@@ -218,7 +228,7 @@
      "text": "1 Ich habe mehrere (gut) Freunde. gute guten gut",
      "msg": "8 cards hold only text: no picture, icon, UI fragment or effect in any of them",
      "stop": 9,
-     "crop": "1440-38-card-visual.jpg",
+     "crop": "1440-41-card-visual.jpg",
      "fix": "give the cards a visual: an inset panel with a UI fragment, a photograph or real icons"
     },
     {
@@ -246,9 +256,9 @@
      "sev": "FAIL",
      "sel": "div#drill > article.dcard:nth-of-type(2) > div.dopts > button:nth-of-type(1)",
      "text": "neuen",
-     "stop": 9,
+     "stop": 8,
      "msg": "\"neuen\" appears 2 times in different looks: pill, outline #4a2c2a and pill, outline #fff8ef",
-     "crop": "1440-39-same-action.jpg",
+     "crop": "1440-37-same-action.jpg",
      "fix": "draw one action the same way everywhere (only the nav copy may be one size smaller)"
     },
     {
@@ -256,9 +266,9 @@
      "sev": "FAIL",
      "sel": "div#drill > article.dcard:nth-of-type(2) > div.dopts > button:nth-of-type(2)",
      "text": "neue",
-     "stop": 9,
+     "stop": 8,
      "msg": "\"neue\" appears 2 times in different looks: pill, outline #4a2c2a and pill, outline #fff8ef",
-     "crop": "1440-40-same-action.jpg",
+     "crop": "1440-38-same-action.jpg",
      "fix": "draw one action the same way everywhere (only the nav copy may be one size smaller)"
     },
     {
@@ -266,9 +276,9 @@
      "sev": "FAIL",
      "sel": "div#drill > article.dcard:nth-of-type(2) > div.dopts > button:nth-of-type(3)",
      "text": "neuer",
-     "stop": 9,
+     "stop": 8,
      "msg": "\"neuer\" appears 2 times in different looks: pill, outline #4a2c2a and pill, outline #fff8ef",
-     "crop": "1440-41-same-action.jpg",
+     "crop": "1440-39-same-action.jpg",
      "fix": "draw one action the same way everywhere (only the nav copy may be one size smaller)"
     },
     {
@@ -288,7 +298,7 @@
      "text": "Детектор окончания Viele frisch___ Brötchen lieg",
      "msg": "3 rows start at 3 different left offsets (+0, +10, +460px)",
      "stop": 6,
-     "crop": "1440-31-stagger.jpg",
+     "crop": "1440-30-stagger.jpg",
      "fix": "start every row of the list on one left edge"
     },
     {
@@ -297,8 +307,8 @@
      "sel": "section#cheat > div.wrap > h2.mega.s > span.hl",
      "text": "на крышке коробки",
      "stop": 10,
-     "msg": "left edge at 449.5px, 18.5px off a common edge of its section at 468px (6 elements)",
-     "crop": "1440-43-off-grid.jpg",
+     "msg": "left edge at 449.5px, 18.5px off a common edge of its section at 468px (6 elements, like span)",
+     "crop": "1440-44-off-grid.jpg",
      "fix": "move it onto the page margin, or the column edge its section uses"
     },
     {
@@ -312,24 +322,14 @@
      "fix": "set it straight"
     },
     {
-     "check": "text-contrast",
-     "sev": "FAIL",
-     "sel": "div.wrap > div.boxes3.stg > article.tbox:nth-of-type(1) > p",
-     "text": "У меня была подработка в кондитерской в Граце. В",
-     "stop": 1,
-     "msg": "body text in #583837 on #f7c6d0 reads 6.83:1 (needs 7:1)",
-     "crop": "1440-11-text-contrast.jpg",
-     "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels"
-    },
-    {
      "check": "section-tile",
      "sev": "FAIL",
      "sel": "section#idea",
      "text": "Полу-артикль и прилагательное-трудяга",
      "shows": "section#words",
-     "msg": "the section is 653px tall (0.73 screens at 1440x900), shorter than the screen: its tile (the screen from its top) shows 592px of it and 247px of the next section, its heading \"Семь слов на ценниках\" on screen",
-     "stop": 18,
-     "crop": "1440-51-section-tile.jpg",
+     "msg": "the section is 653px tall (0.73 screens at 1440x900), shorter than the screen: its tile (the screen from its top) shows 593px of it and 246px of the next section, its heading \"Семь слов на ценниках\" on screen",
+     "stop": 17,
+     "crop": "1440-50-section-tile.jpg",
      "fix": "set every section after the hero to one screen or two (height: calc(var(--h,1) * 100vh)) and fit its content above --padb"
     },
     {
@@ -339,30 +339,9 @@
      "text": "Семь слов на ценниках",
      "shows": "section#cases",
      "msg": "the section is 579px tall (0.64 screens at 1440x900), shorter than the screen: its tile (the screen from its top) shows 518px of it and 321px of the next section, its heading \"Коробка по падежам\" on screen",
-     "stop": 19,
-     "crop": "1440-52-section-tile.jpg",
+     "stop": 18,
+     "crop": "1440-51-section-tile.jpg",
      "fix": "set every section after the hero to one screen or two (height: calc(var(--h,1) * 100vh)) and fit its content above --padb"
-    },
-    {
-     "check": "section-tile",
-     "sev": "FAIL",
-     "sel": "section#cases",
-     "text": "Коробка по падежам",
-     "shows": "section#table",
-     "msg": "the section is 577px tall (0.64 screens at 1440x900), shorter than the screen: its tile (the screen from its top) shows 517px of it and 322px of the next section, its heading \"Таблица окончаний: четыре полк\" on screen",
-     "stop": 20,
-     "crop": "1440-53-section-tile.jpg",
-     "fix": "set every section after the hero to one screen or two (height: calc(var(--h,1) * 100vh)) and fit its content above --padb"
-    },
-    {
-     "check": "focus-visible",
-     "sev": "FAIL",
-     "sel": "section#route > div.wrap > div.route > a.stop:nth-of-type(1)",
-     "text": "1 Главная идея Полу-артикли и прилагательное в пол",
-     "stop": 22,
-     "msg": "Tab stop 10, a \"1 Главная идея Полу-артикли и прилагательное в пол\": the focus lands on something you cannot see",
-     "crop": "1440-55-focus-visible.jpg",
-     "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus"
     },
     {
      "check": "cut-text",
@@ -370,8 +349,8 @@
      "sel": "div.wrap > h2.mega.s > span.hl > div.wd:nth-of-type(1)",
      "text": "переписывали",
      "msg": "sits across the edge of a panel behind it (and 11 more like it: \"прилагательное-трудяга\", \"ценниках\", \"падежам\", \"приклеить\", ...)",
-     "stop": 1,
-     "crop": "1440-12-cut-text.jpg",
+     "stop": 0,
+     "crop": "1440-07-cut-text.jpg",
      "fix": "give the text room: no overflow clipping a line, no line past its box"
     },
     {
@@ -381,7 +360,7 @@
      "text": "Nom. -e",
      "msg": "the card title \"Nom. -e\" names no product, part, place or section (5 card titles like it) (and 4 more like it: \"Gen. -er\", \"Dat. -en\", \"Akk. -e\", \"e · en · er\")",
      "stop": 5,
-     "crop": "1440-28-copy-headings.jpg",
+     "crop": "1440-27-copy-headings.jpg",
      "fix": "name the thing in every heading: the product, a part, the place or a section noun"
     },
     {
@@ -391,7 +370,7 @@
      "text": "wenige",
      "msg": "\"wenige\" does not start with a verb (book, buy, try, start, get, see...) (and 25 more like it: \"einige\", \"gute\", \"guten\", \"guter\", ...)",
      "stop": 0,
-     "crop": "1440-07-copy-buttons.jpg",
+     "crop": "1440-08-copy-buttons.jpg",
      "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")"
     },
     {
@@ -410,18 +389,18 @@
      "text": "Тест",
      "msg": "2 labels for one target /lesson/index.html#quiz: \"Тест\", \"К тесту\"",
      "stop": 0,
-     "crop": "1440-08-copy-actions.jpg",
+     "crop": "1440-09-copy-actions.jpg",
      "fix": "few actions, one wording: at most 2 in the hero, the main action word for word in nav, hero and close"
     },
     {
-     "check": "off-grid",
+     "check": "right-edge",
      "sev": "WARN",
-     "sel": "section#story > div.wrap > h2.mega.s",
-     "text": "Табличка, которую переписывали три раза",
-     "msg": "the section's heading starts at 32px, 129px off the page margin (161px), and no other section starts there",
-     "stop": 1,
-     "crop": "1440-13-off-grid.jpg",
-     "fix": "move it onto the page margin, or the column edge its section uses"
+     "sel": "section#story > div.wrap > h2.mega.s > span.hl",
+     "text": "переписывали три раза",
+     "stop": 0,
+     "msg": "its right edge stops 17px short of the content's right edge (1278px), which article.tbox:nth-of-type(3) reaches",
+     "crop": "1440-10-right-edge.jpg",
+     "fix": "end it on the content's right edge, like the other blocks of its section"
     },
     {
      "check": "centre-axis",
@@ -430,7 +409,7 @@
      "text": "frische",
      "msg": "centred text 496px right of the middle of its box (1216px against 720px)",
      "stop": 6,
-     "crop": "1440-32-centre-axis.jpg",
+     "crop": "1440-31-centre-axis.jpg",
      "fix": "centre the block on its container (margin-inline: auto), or set it on the left grid"
     },
     {
@@ -439,19 +418,9 @@
      "sel": "div#qz > p.qq",
      "text": "Einige ___ Kollegen kommen morgen.",
      "msg": "centred text 221px left of the middle of its box (499px against 720px)",
-     "stop": 10,
-     "crop": "1440-44-centre-axis.jpg",
+     "stop": 9,
+     "crop": "1440-42-centre-axis.jpg",
      "fix": "centre the block on its container (margin-inline: auto), or set it on the left grid"
-    },
-    {
-     "check": "section-gaps",
-     "sev": "WARN",
-     "sel": "main#top > section.hero / section#story",
-     "text": "",
-     "stop": 0,
-     "msg": "221px between these sections, +42% against the median 156px",
-     "crop": "1440-09-section-gaps.jpg",
-     "fix": "use one gap between sections (all within 25% of each other)"
     },
     {
      "check": "section-gaps",
@@ -459,8 +428,8 @@
      "sel": "section#route / main#top > div.band-wrap",
      "text": "",
      "stop": 2,
-     "msg": "106px between these sections, -32% against the median 156px",
-     "crop": "1440-18-section-gaps.jpg",
+     "msg": "100px between these sections, -36% against the median 156px",
+     "crop": "1440-19-section-gaps.jpg",
      "fix": "use one gap between sections (all within 25% of each other)"
     },
     {
@@ -470,7 +439,7 @@
      "text": "",
      "stop": 2,
      "msg": "95px between these sections, -39% against the median 156px",
-     "crop": "1440-19-section-gaps.jpg",
+     "crop": "1440-20-section-gaps.jpg",
      "fix": "use one gap between sections (all within 25% of each other)"
     },
     {
@@ -478,7 +447,7 @@
      "sev": "WARN",
      "sel": "div.wrap.two > div.compare.rv > div.formula > span:nth-of-type(1)",
      "text": "полу-артикль",
-     "stop": 3,
+     "stop": 2,
      "msg": "\"полу-артикль\" looks like a button (pill, fill #bde6d2, the same look as the page's buttons) but is not a link or a button (2 like it)",
      "crop": "1440-21-fake-button.jpg",
      "fix": "make it a real link or button, or drop its button look"
@@ -490,7 +459,7 @@
      "text": "frische",
      "stop": 6,
      "msg": "\"frische\" looks like a button (pill, fill #4a2c2a, the same look as the page's buttons) but is not a link or a button (2 like it)",
-     "crop": "1440-33-fake-button.jpg",
+     "crop": "1440-32-fake-button.jpg",
      "fix": "make it a real link or button, or drop its button look"
     },
     {
@@ -500,7 +469,7 @@
      "text": "wenige",
      "msg": "stands 371px down from the nearest text of its block (\"несколько маленьких тортиков\") (and 3 more like it: \"einige\", \"mehrere\", \"viele\")",
      "stop": 0,
-     "crop": "1440-10-stranded-action.jpg",
+     "crop": "1440-11-stranded-action.jpg",
      "fix": "put the button under or beside the text it belongs to"
     },
     {
@@ -517,20 +486,31 @@
      "sev": "WARN",
      "sel": "section#words",
      "text": "Семь слов на ценниках После каждого из н",
-     "msg": "4 flat grounds across the page (#fff8ef section x9, #bde6d2 section x2, #f7c6d0 section x2, #4a2c2a section x2): three at most (the base, a surface, an inverse)",
-     "stop": 4,
-     "crop": "1440-25-grounds.jpg",
+     "msg": "4 flat grounds across the page (#fff8ef section x10, #bde6d2 section x2, #f7c6d0 section x2, #4a2c2a section x2): three at most (the base, a surface, an inverse)",
+     "stop": 3,
+     "crop": "1440-23-grounds.jpg",
      "fix": "three flat grounds at most (the base, one surface, one inverse): lay the other bands on one of them"
     },
     {
      "check": "one-screen",
      "sev": "WARN",
-     "sel": "section#idea",
-     "text": "Полу-артикль и прилагательное-трудяга",
-     "msg": "8 sections are shorter than the screen, so the next one's heading or picture shows with them: \"Полу-артикль и прилагательное-трудяга\" is 653px of the 839px under the nav, and \"Семь слов на ценниках\" shows below it (\"Семь слов на ценника\", \"Коробка по падежам\", \"Детектор: какой хвос\")",
+     "sel": "section#story",
+     "text": "Табличка, которую переписывали три раза",
+     "msg": "9 sections are shorter than the screen, so the next one's heading or picture shows with them: \"Табличка, которую переписывали три раза\" is 534px of the 839px under the nav, and \"Меню гайда\" shows below it (\"Полу-артикль и прила\", \"Семь слов на ценника\", \"Коробка по падежам\")",
      "fix": "give each section the screen (min-height: 100svh less the nav, its content centred), or join two short ones into one",
-     "stop": 3,
-     "crop": "1440-22-one-screen.jpg"
+     "stop": 1,
+     "crop": "1440-15-one-screen.jpg"
+    },
+    {
+     "check": "section-tile",
+     "sev": "WARN",
+     "sel": "section#table",
+     "text": "Таблица окончаний: четыре полки",
+     "shows": "section#detector",
+     "msg": "the section is 835px tall (0.93 screens at 1440x900), shorter than the screen: its tile (the screen from its top) shows 774px of it and only 65px of the next section's ground (\"Детектор: какой хвост приклеит\"), none of its content (and 7 more like it: \"Детектор: какой хвос\", \"Пять фраз из жизни\", \"Как запомнить: три к\", \"Упражнение: допеки о\")",
+     "stop": 20,
+     "crop": "1440-53-section-tile.jpg",
+     "fix": "set every section after the hero to one screen or two (height: calc(var(--h,1) * 100vh)) and fit its content above --padb"
     },
     {
      "check": "skip-link",
@@ -565,7 +545,7 @@
      "sev": "FAIL",
      "sel": "section#story",
      "text": "Табличка, которую переписывали три раза ",
-     "msg": "134px of the next section shows on the first screen (from 766px on a 900px screen): nothing below the hero shows at load (SR-1)",
+     "msg": "164px of the next section shows on the first screen (from 736px on a 900px screen): nothing below the hero shows at load (SR-1)",
      "fix": "end the hero at the fold so nothing of the next section shows at load (hero height: 100svh)",
      "rule": "SR-1 T2"
     },
@@ -593,34 +573,34 @@
      "sev": "FAIL",
      "sel": "section#remember",
      "text": "Как запомнить: три коробки 1Артикля нетП",
-     "msg": "the section is 460px tall (0.5 screens), 440px short of one screen (900px): every section after the hero is one screen or two, 2px either way (and 12 more like it: \"Меню гайда 1Главная идея\", \"Окончания ты уже знаешь.\", \"Коробка по падежам Кладё\") (SR-2)",
+     "msg": "the section is 460px tall (0.5 screens), 440px short of one screen (900px): every section after the hero is one screen or two, 2px either way (and 12 more like it: \"Меню гайда 1Главная идея\", \"Окончания ты уже знаешь.\", \"Табличка, которую перепи\") (SR-2)",
      "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
      "rule": "SR-2 T-height"
     },
     {
      "check": "section-height",
      "sev": "FAIL",
-     "sel": "footer",
-     "text": "Stellas · немецкий без водыГайд: прилага",
-     "msg": "the section starts at 9464px, 436px above the screen grid (11 x 900px): sections start on whole screens (SR-2)",
+     "sel": "section#cases",
+     "text": "Коробка по падежам Кладём в коробку mehr",
+     "msg": "the section starts at 3110px, 410px below the screen grid (3 x 900px): sections start on whole screens (SR-2)",
      "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
      "rule": "SR-2 T-grid"
     },
     {
      "check": "section-height",
      "sev": "FAIL",
-     "sel": "section#quiz",
-     "text": "Тест на шесть вопросов Тут уже все три о",
-     "msg": "the section starts at 7669px, 431px above the screen grid (9 x 900px): sections start on whole screens (SR-2)",
+     "sel": "section#remember",
+     "text": "Как запомнить: три коробки 1Артикля нетП",
+     "msg": "the section starts at 5912px, 388px above the screen grid (7 x 900px): sections start on whole screens (SR-2)",
      "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
      "rule": "SR-2 T-grid"
     },
     {
      "check": "section-height",
      "sev": "FAIL",
-     "sel": "section#table",
-     "text": "Таблица окончаний: четыре полки Таблица ",
-     "msg": "the section starts at 4023px, 423px below the screen grid (4 x 900px): sections start on whole screens (and 13 more like it: \"Полу-артикль и прилагате\", \"Упражнение: допеки оконч\", \"Детектор: какой хвост пр\") (SR-2)",
+     "sel": "main#top > section.outro",
+     "text": "Окончания ты уже знаешь. Коробка собрана",
+     "msg": "the section starts at 8630px, 370px above the screen grid (10 x 900px): sections start on whole screens (and 13 more like it: \"Меню гайда 1Главная идея\", \"Семь слов на ценниках По\", \"Табличка, которую перепи\") (SR-2)",
      "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
      "rule": "SR-2 T-grid"
     },
@@ -629,7 +609,7 @@
      "sev": "FAIL",
      "sel": "main#top > div.band-wrap",
      "text": "einige mehrere viele wenige verschiedene",
-     "msg": "the section's content does not fit it: its content is 37px taller than the section (scrollHeight 157, clientHeight 120); its lowest content ends 115px below its top, past 48px (the section less 72px of bottom padding) (SR-2)",
+     "msg": "the section's content does not fit it: its content is 38px taller than the section (scrollHeight 158, clientHeight 120); its lowest content ends 116px below its top, past 48px (the section less 72px of bottom padding) (SR-2)",
      "fix": "fit the content above the section's bottom padding (--padb), or make it two screens (.g2) in two groups",
      "rule": "SR-2 T-fit"
     },
@@ -648,7 +628,7 @@
      "sev": "WARN",
      "sel": "main#top > div.band-wrap / section#idea",
      "text": "",
-     "msg": "100px of air between the content of these two sections: 128-480px (64-600px WARN) (every gap out of the band at 1440px, top to bottom: 106px after \"Меню гайда 1Главная \", 100px after \"einige mehrere viele\") (SR-3)",
+     "msg": "99px of air between the content of these two sections: 128-480px (64-600px WARN) (every gap out of the band at 1440px, top to bottom: 108px after \"Меню гайда 1Главная \", 99px after \"einige mehrere viele\") (SR-3)",
      "fix": "keep 128-480px of air between the content of neighbouring sections (112-420px on a phone): the sections' padding (--padt, --padb)",
      "rule": "SR-3 T-gap"
     },
@@ -657,16 +637,16 @@
      "sev": "WARN",
      "sel": "section#route / main#top > div.band-wrap",
      "text": "",
-     "msg": "106px of air between the content of these two sections: 128-480px (64-600px WARN) (SR-3)",
+     "msg": "108px of air between the content of these two sections: 128-480px (64-600px WARN) (SR-3)",
      "fix": "keep 128-480px of air between the content of neighbouring sections (112-420px on a phone): the sections' padding (--padt, --padb)",
      "rule": "SR-3 T-gap"
     },
     {
      "check": "one-section",
      "sev": "FAIL",
-     "sel": "section#practice",
-     "text": "Упражнение: допеки окончание Выбери прав",
-     "msg": "the screen at scroll 7200px (stride 8) shows 408px of section 12 and the content of 2 sections, over 24px each beside section 13: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+     "sel": "section#remember > div.wrap > h2.mega.s",
+     "text": "Как запомнить: три коробки",
+     "msg": "the screen at scroll 5400px (stride 6) shows 388px of section 11 and the heading of section 11 whole and the content of 2 sections, over 24px each beside section 10: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
      "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
      "rule": "SR-4 T-views",
      "crop": "1440-rhythm-04-one-section.jpg"
@@ -674,18 +654,18 @@
     {
      "check": "one-section",
      "sev": "FAIL",
-     "sel": "section#remember",
-     "text": "Как запомнить: три коробки 1Артикля нетП",
-     "msg": "the screen at scroll 6300px (stride 7) shows 346px of section 11 and the content of 2 sections, over 24px each beside section 12: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+     "sel": "main#top > section.outro > div.wrap > h2.mega",
+     "text": "Окончания ты уже знаешь. Коробка собрана",
+     "msg": "the screen at scroll 8100px (stride 9) shows 370px of section 15 and the heading of section 15 whole and the content of 2 sections, over 24px each beside section 14: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
      "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
      "rule": "SR-4 T-views"
     },
     {
      "check": "one-section",
      "sev": "FAIL",
-     "sel": "section#table > div.wrap > h2.mega.s",
-     "text": "Таблица окончаний: четыре полки",
-     "msg": "the screen at scroll 3445px (the top of section 7) shows 322px of section 8 and the heading of section 8 whole and the content of 2 sections, over 24px each beside section 7: a screen shows one section (another may peek 8px, 24px WARN) (and 19 more like it: scroll 2866px, scroll 4500px, scroll 1605px) (SR-4)",
+     "sel": "section#route > div.wrap > h2.mega.s",
+     "text": "Меню гайда",
+     "msg": "the screen at scroll 736px (the top of section 2) shows 366px of section 3 and the heading of section 3 whole and the content of 2 sections, over 24px each beside section 2: a screen shows one section (another may peek 8px, 24px WARN) (and 20 more like it: scroll 2700px, scroll 3110px, scroll 2531px) (SR-4)",
      "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
      "rule": "SR-4 T-views"
     },
@@ -699,20 +679,11 @@
      "rule": "SR-4 T-dom"
     },
     {
-     "check": "one-section",
-     "sev": "FAIL",
-     "sel": "section#story > div.wrap > h2.mega.s > span.hl",
-     "text": "переписывали три раза",
-     "msg": "a band: a box 91% of the section wide on a ground of its own that holds only text: the section's own ground is the band (SR-4)",
-     "fix": "put every block of <main> in a <section>, and give a band its own section instead of a ground inside one",
-     "rule": "SR-4 T-dom"
-    },
-    {
      "check": "one-heading",
      "sev": "FAIL",
-     "sel": "section#idea > div.wrap.two > div:nth-of-type(1) > h2.mega.s",
-     "text": "Полу-артикль и прилагательное-трудяга",
-     "msg": "headings of two sections show whole on one screen at 25 of 175 scroll positions (14.3%; at scroll 1600, 2150, 2200, 2750px), here with \"Меню гайда\": at most 3% on a desktop (SR-5)",
+     "sel": "section#route > div.wrap > h2.mega.s",
+     "text": "Меню гайда",
+     "msg": "headings of two sections show whole on one screen at 31 of 168 scroll positions (18.5%; at scroll 550, 600, 650, 700px), here with \"Табличка, которую переписывали т\": at most 3% on a desktop (SR-5)",
      "fix": "make the sections one screen tall so their headings sit a screen apart and two never share one",
      "rule": "SR-5 T2",
      "crop": "1440-rhythm-05-one-heading.jpg"
@@ -720,9 +691,9 @@
     {
      "check": "container-edges",
      "sev": "FAIL",
-     "sel": "section#story",
-     "text": "Табличка, которую переписывали три раза ",
-     "msg": "the content of section 2 runs 0px from the left and 792px from the right: the page's container starts at 130px; 0 and 792px are not one margin; the margin is 64-120px at 1440px (one container, equal margins, 2px either way) (SR-6)",
+     "sel": "main#top > div.band-wrap",
+     "text": "einige mehrere viele wenige verschiedene",
+     "msg": "the content of section 4 runs 0px from the left and 0px from the right (read from its outermost blocks: no .wrap): the page's container starts at 130px; the margin is 64-120px at 1440px (one container, equal margins, 2px either way) (SR-6)",
      "fix": "use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone",
      "rule": "SR-6 T1-margins",
      "crop": "1440-rhythm-06-container-edges.jpg"
@@ -730,9 +701,9 @@
     {
      "check": "container-edges",
      "sev": "FAIL",
-     "sel": "main#top > div.band-wrap",
-     "text": "einige mehrere viele wenige verschiedene",
-     "msg": "the content of section 4 runs 0px from the left and 0px from the right (read from its outermost blocks: no .wrap): the page's container starts at 130px; the margin is 64-120px at 1440px (one container, equal margins, 2px either way) (and 16 more like it: \"stellas Тест\", \"Einige, mehrere, viele: \", \"Меню гайда 1Главная идея\") (SR-6)",
+     "sel": "header.topbar",
+     "text": "stellas Тест",
+     "msg": "the nav's content runs 130px from the left and 130px from the right: the margin is 64-120px at 1440px (one container, equal margins, 2px either way) (and 16 more like it: \"Einige, mehrere, viele: \", \"Табличка, которую перепи\", \"Меню гайда 1Главная идея\") (SR-6)",
      "fix": "use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone",
      "rule": "SR-6 T1-margins"
     },
@@ -784,9 +755,9 @@
     {
      "check": "container-edges",
      "sev": "FAIL",
-     "sel": "section#detector > div.wrap > h2.mega.s > span.hl",
-     "text": "какой хвост приклеить",
-     "msg": "a box over half the container wide runs 448-1058px, not on the container's lines at 130-1310px (and 6 more like it: \"Все эти слова стоят толь\", \"В Dativ множественного ч\", \"Детектор окончания Viele\") (SR-6)",
+     "sel": "section#story > div.wrap > h2.mega.s > span.hl",
+     "text": "переписывали три раза",
+     "msg": "a box over half the container wide runs 638-1261px, not on the container's lines at 130-1310px (and 6 more like it: \"какой хвост приклеить\", \"Все эти слова стоят толь\", \"В Dativ множественного ч\") (SR-6)",
      "fix": "run the picture or box from the container's left line to its right line, or put it in a row or a split",
      "rule": "SR-6 T6-right-edges"
     },
@@ -908,7 +879,7 @@
      "text": "folgende следующие",
      "msg": "fills 48% of its grid row and leaves 52% of it empty on the right",
      "stop": 6,
-     "crop": "390-26-row-gap.jpg",
+     "crop": "390-25-row-gap.jpg",
      "fix": "fill the row at this width: span the columns, or stack the split"
     },
     {
@@ -916,9 +887,9 @@
      "sev": "FAIL",
      "sel": "div.band-wrap > div.band > div.track > span:nth-of-type(1)",
      "text": "einige mehrere viele wenige verschiedene zahlrei",
-     "msg": "cut 36px by the left edge of the screen",
+     "msg": "cut 52px at the left by the overflow of main#top > div.band-wrap",
      "stop": 4,
-     "crop": "390-18-cut-text.jpg",
+     "crop": "390-17-cut-text.jpg",
      "fix": "give the text room: no overflow clipping a line, no line past its box"
     },
     {
@@ -926,9 +897,9 @@
      "sev": "FAIL",
      "sel": "div.band-wrap > div.band > div.track > span:nth-of-type(2)",
      "text": "einige mehrere viele wenige verschiedene zahlrei",
-     "msg": "cut 21px at the right by the overflow of main#top > div.band-wrap",
+     "msg": "cut 67px by the right edge of the screen",
      "stop": 4,
-     "crop": "390-19-cut-text.jpg",
+     "crop": "390-18-cut-text.jpg",
      "fix": "give the text room: no overflow clipping a line, no line past its box"
     },
     {
@@ -938,7 +909,7 @@
      "text": "Детектор окончания Viele frisch___ Brötchen lieg",
      "msg": "starts \"opacity\" (0.4 s) the moment it is scrolled into view (an IntersectionObserver) on span.fa.on",
      "stop": 11,
-     "crop": "390-36-scroll-reveal.jpg",
+     "crop": "390-35-scroll-reveal.jpg",
      "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view"
     },
     {
@@ -968,7 +939,7 @@
      "text": "Меню гайда",
      "msg": "no picture, effect or mock in this section; a feature section needs a visual",
      "stop": 3,
-     "crop": "390-17-no-visual.jpg",
+     "crop": "390-16-no-visual.jpg",
      "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
     },
     {
@@ -978,7 +949,7 @@
      "text": "Полу-артикль и прилагательное-трудяга",
      "msg": "no picture, effect or mock in this section; a feature section needs a visual",
      "stop": 5,
-     "crop": "390-23-no-visual.jpg",
+     "crop": "390-22-no-visual.jpg",
      "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
     },
     {
@@ -988,7 +959,7 @@
      "text": "Семь слов на ценниках",
      "msg": "no picture, effect or mock in this section; a feature section needs a visual",
      "stop": 6,
-     "crop": "390-27-no-visual.jpg",
+     "crop": "390-26-no-visual.jpg",
      "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
     },
     {
@@ -998,7 +969,7 @@
      "text": "Коробка по падежам",
      "msg": "no picture, effect or mock in this section; a feature section needs a visual",
      "stop": 7,
-     "crop": "390-28-no-visual.jpg",
+     "crop": "390-27-no-visual.jpg",
      "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
     },
     {
@@ -1008,7 +979,7 @@
      "text": "Таблица окончаний: четыре полки",
      "msg": "no picture, effect or mock in this section; a feature section needs a visual",
      "stop": 9,
-     "crop": "390-32-no-visual.jpg",
+     "crop": "390-31-no-visual.jpg",
      "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
     },
     {
@@ -1018,7 +989,7 @@
      "text": "Детектор: какой хвост приклеить",
      "msg": "no picture, effect or mock in this section; a feature section needs a visual",
      "stop": 11,
-     "crop": "390-37-no-visual.jpg",
+     "crop": "390-36-no-visual.jpg",
      "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
     },
     {
@@ -1028,7 +999,7 @@
      "text": "Пять фраз из жизни",
      "msg": "no picture, effect or mock in this section; a feature section needs a visual",
      "stop": 12,
-     "crop": "390-41-no-visual.jpg",
+     "crop": "390-40-no-visual.jpg",
      "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
     },
     {
@@ -1038,7 +1009,7 @@
      "text": "Как запомнить: три коробки",
      "msg": "no picture, effect or mock in this section; a feature section needs a visual",
      "stop": 13,
-     "crop": "390-42-no-visual.jpg",
+     "crop": "390-41-no-visual.jpg",
      "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
     },
     {
@@ -1048,7 +1019,7 @@
      "text": "Упражнение: допеки окончание",
      "msg": "no picture, effect or mock in this section; a feature section needs a visual",
      "stop": 15,
-     "crop": "390-47-no-visual.jpg",
+     "crop": "390-46-no-visual.jpg",
      "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
     },
     {
@@ -1058,7 +1029,7 @@
      "text": "Тест на шесть вопросов",
      "msg": "no picture, effect or mock in this section; a feature section needs a visual",
      "stop": 17,
-     "crop": "390-49-no-visual.jpg",
+     "crop": "390-48-no-visual.jpg",
      "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
     },
     {
@@ -1068,7 +1039,7 @@
      "text": "Шпаргалка на крышке коробки",
      "msg": "no picture, effect or mock in this section; a feature section needs a visual",
      "stop": 18,
-     "crop": "390-50-no-visual.jpg",
+     "crop": "390-49-no-visual.jpg",
      "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
     },
     {
@@ -1078,7 +1049,7 @@
      "text": "Окончания ты уже знаешь. Коробка собрана.",
      "msg": "the closing section is only text: no picture, icon, mock or effect in it",
      "stop": 19,
-     "crop": "390-51-text-only.jpg",
+     "crop": "390-50-text-only.jpg",
      "fix": "give the section a visual: a photograph that fits, the real icons, or a UI fragment on a ground"
     },
     {
@@ -1088,7 +1059,7 @@
      "text": "Nom. -e м. mehrere kleine Männer ж. mehrere klei",
      "msg": "4 cards hold only text: no picture, icon, UI fragment or effect in any of them",
      "stop": 9,
-     "crop": "390-33-card-visual.jpg",
+     "crop": "390-32-card-visual.jpg",
      "fix": "give the cards a visual: an inset panel with a UI fragment, a photograph or real icons"
     },
     {
@@ -1098,7 +1069,7 @@
      "text": "1 Артикля нет После этих слов артикля нет → прил",
      "msg": "3 cards hold only text: no picture, icon, UI fragment or effect in any of them",
      "stop": 13,
-     "crop": "390-43-card-visual.jpg",
+     "crop": "390-42-card-visual.jpg",
      "fix": "give the cards a visual: an inset panel with a UI fragment, a photograph or real icons"
     },
     {
@@ -1108,7 +1079,7 @@
      "text": "1 Ich habe mehrere (gut) Freunde. gute guten gut",
      "msg": "8 cards hold only text: no picture, icon, UI fragment or effect in any of them",
      "stop": 15,
-     "crop": "390-48-card-visual.jpg",
+     "crop": "390-47-card-visual.jpg",
      "fix": "give the cards a visual: an inset panel with a UI fragment, a photograph or real icons"
     },
     {
@@ -1138,7 +1109,7 @@
      "text": "neuen",
      "stop": 14,
      "msg": "\"neuen\" appears 2 times in different looks: pill, outline #4a2c2a and pill, outline #fff8ef",
-     "crop": "390-44-same-action.jpg",
+     "crop": "390-43-same-action.jpg",
      "fix": "draw one action the same way everywhere (only the nav copy may be one size smaller)"
     },
     {
@@ -1148,7 +1119,7 @@
      "text": "neue",
      "stop": 14,
      "msg": "\"neue\" appears 2 times in different looks: pill, outline #4a2c2a and pill, outline #fff8ef",
-     "crop": "390-45-same-action.jpg",
+     "crop": "390-44-same-action.jpg",
      "fix": "draw one action the same way everywhere (only the nav copy may be one size smaller)"
     },
     {
@@ -1158,7 +1129,7 @@
      "text": "neuer",
      "stop": 14,
      "msg": "\"neuer\" appears 2 times in different looks: pill, outline #4a2c2a and pill, outline #fff8ef",
-     "crop": "390-46-same-action.jpg",
+     "crop": "390-45-same-action.jpg",
      "fix": "draw one action the same way everywhere (only the nav copy may be one size smaller)"
     },
     {
@@ -1178,18 +1149,8 @@
      "text": "einige mehrere viele wenige verschiedene zahlrei",
      "msg": "rotated -2.5°",
      "stop": 4,
-     "crop": "390-20-tilt.jpg",
+     "crop": "390-19-tilt.jpg",
      "fix": "set it straight"
-    },
-    {
-     "check": "text-contrast",
-     "sev": "FAIL",
-     "sel": "div.wrap > div.boxes3.stg > article.tbox:nth-of-type(1) > p",
-     "text": "У меня была подработка в кондитерской в Граце. В",
-     "stop": 2,
-     "msg": "body text in #583837 on #f7c6d0 reads 6.83:1 (needs 7:1)",
-     "crop": "390-15-text-contrast.jpg",
-     "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels"
     },
     {
      "check": "section-tile",
@@ -1199,18 +1160,18 @@
      "shows": "section#examples",
      "msg": "the section is 679px tall (0.80 screens at 390x844), shorter than the screen: its tile (the screen from its top) shows 618px of it and 165px of the next section, its heading \"Пять фраз из жизни\" on screen",
      "stop": 21,
-     "crop": "390-54-section-tile.jpg",
+     "crop": "390-53-section-tile.jpg",
      "fix": "set every section after the hero to one screen or two (height: calc(var(--h,1) * 100vh)) and fit its content above --padb"
     },
     {
      "check": "section-tile",
      "sev": "FAIL",
-     "sel": "main#top > section.outro",
-     "text": "Окончания ты уже знаешь. Коробка собрана",
+     "sel": "section#quiz",
+     "text": "Тест на шесть вопросов",
      "shows": "section#cheat",
-     "msg": "the section is 386px tall (0.46 screens at 390x844), shorter than the screen: its tile, held at the page's end (scroll 13308px) shows 386px of it and 205px of the section above (\"Шпаргалка на крышке коробки\"), its picture on screen",
-     "stop": 25,
-     "crop": "390-58-section-tile.jpg",
+     "msg": "the section is 730px tall (0.86 screens at 390x844), shorter than the screen: its tile (the screen from its top) shows 669px of it and 114px of the next section, its heading \"Шпаргалка на крышке коробки\" on screen",
+     "stop": 23,
+     "crop": "390-55-section-tile.jpg",
      "fix": "set every section after the hero to one screen or two (height: calc(var(--h,1) * 100vh)) and fit its content above --padb"
     },
     {
@@ -1270,7 +1231,7 @@
      "text": "Nom.",
      "msg": "a 69x42px tap target: under the 44px a phone needs",
      "stop": 7,
-     "crop": "390-29-tap-size.jpg",
+     "crop": "390-28-tap-size.jpg",
      "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box"
     },
     {
@@ -1280,7 +1241,7 @@
      "text": "Akk.",
      "msg": "a 64x42px tap target (and 2 more like it on this screen): under the 44px a phone needs",
      "stop": 7,
-     "crop": "390-30-tap-size.jpg",
+     "crop": "390-29-tap-size.jpg",
      "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box"
     },
     {
@@ -1290,7 +1251,7 @@
      "text": "",
      "msg": "a 32x32px tap target: under the 44px a phone needs",
      "stop": 11,
-     "crop": "390-38-tap-size.jpg",
+     "crop": "390-37-tap-size.jpg",
      "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box"
     },
     {
@@ -1320,7 +1281,7 @@
      "text": "Таблица окончаний: четыре полки",
      "msg": "a section over 1.5 screens long with no link or button in it",
      "stop": 9,
-     "crop": "390-34-cta.jpg",
+     "crop": "390-33-cta.jpg",
      "fix": "add the action: a button in the hero, one on every priced item, one in the closing section"
     },
     {
@@ -1330,7 +1291,7 @@
      "text": "mehrere kleine Kekse",
      "msg": "1 line of plain text set larger than the section headings (27.3px against h2 26px)",
      "stop": 8,
-     "crop": "390-31-heading-scale.jpg",
+     "crop": "390-30-heading-scale.jpg",
      "fix": "size headings by level: the h1 largest, one size per level, each level below the one above"
     },
     {
@@ -1350,7 +1311,7 @@
      "text": "Детектор окончания Viele frisch___ Brötchen lieg",
      "msg": "3 rows start at 2 different left offsets (+0, +2, +88px)",
      "stop": 11,
-     "crop": "390-39-stagger.jpg",
+     "crop": "390-38-stagger.jpg",
      "fix": "start every row of the list on one left edge"
     },
     {
@@ -1360,7 +1321,7 @@
      "text": "прилагательное как без артикля",
      "stop": 5,
      "msg": "its right edge stops 53px short of the content's right edge (375px), which span.hl reaches",
-     "crop": "390-24-right-edge.jpg",
+     "crop": "390-23-right-edge.jpg",
      "fix": "end it on the content's right edge, like the other blocks of its section"
     },
     {
@@ -1370,7 +1331,7 @@
      "text": "какой хвост приклеить",
      "stop": 10,
      "msg": "its right edge stops 15px short of the content's right edge (375px), which div.flow.rv reaches",
-     "crop": "390-35-right-edge.jpg",
+     "crop": "390-34-right-edge.jpg",
      "fix": "end it on the content's right edge, like the other blocks of its section"
     },
     {
@@ -1379,8 +1340,8 @@
      "sel": "section#route / main#top > div.band-wrap",
      "text": "",
      "stop": 4,
-     "msg": "66px between these sections, -45% against the median 120px",
-     "crop": "390-21-section-gaps.jpg",
+     "msg": "60px between these sections, -50% against the median 120px",
+     "crop": "390-20-section-gaps.jpg",
      "fix": "use one gap between sections (all within 25% of each other)"
     },
     {
@@ -1389,8 +1350,8 @@
      "sel": "main#top > div.band-wrap / section#idea",
      "text": "",
      "stop": 4,
-     "msg": "60px between these sections, -50% against the median 120px",
-     "crop": "390-22-section-gaps.jpg",
+     "msg": "63px between these sections, -47% against the median 120px",
+     "crop": "390-21-section-gaps.jpg",
      "fix": "use one gap between sections (all within 25% of each other)"
     },
     {
@@ -1400,7 +1361,7 @@
      "text": "",
      "stop": 19,
      "msg": "89px between these sections, -26% against the median 120px",
-     "crop": "390-52-section-gaps.jpg",
+     "crop": "390-51-section-gaps.jpg",
      "fix": "use one gap between sections (all within 25% of each other)"
     },
     {
@@ -1410,7 +1371,7 @@
      "text": "полу-артикль",
      "stop": 5,
      "msg": "\"полу-артикль\" looks like a button (pill, fill #bde6d2, the same look as the page's buttons) but is not a link or a button (2 like it)",
-     "crop": "390-25-fake-button.jpg",
+     "crop": "390-24-fake-button.jpg",
      "fix": "make it a real link or button, or drop its button look"
     },
     {
@@ -1420,7 +1381,7 @@
      "text": "frische",
      "stop": 11,
      "msg": "\"frische\" looks like a button (pill, fill #4a2c2a, the same look as the page's buttons) but is not a link or a button (2 like it)",
-     "crop": "390-40-fake-button.jpg",
+     "crop": "390-39-fake-button.jpg",
      "fix": "make it a real link or button, or drop its button look"
     },
     {
@@ -1440,7 +1401,7 @@
      "text": "Табличка Я написал: Viele frischen Torte",
      "msg": "5 flat grounds across the page (#fff8ef section x22, #fffdf9 band x6, #f7c6d0 band x4, #bde6d2 band x3, #4a2c2a band x4): three at most (the base, a surface, an inverse)",
      "stop": 2,
-     "crop": "390-16-grounds.jpg",
+     "crop": "390-15-grounds.jpg",
      "fix": "three flat grounds at most (the base, one surface, one inverse): lay the other bands on one of them"
     },
     {
@@ -1451,7 +1412,7 @@
      "shows": "main#top > section.outro",
      "msg": "the section is 779px tall (0.92 screens at 390x844), shorter than the screen: its tile (the screen from its top) shows 718px of it and only 65px of the next section's ground (\"Окончания ты уже знаешь. Короб\"), none of its content",
      "stop": 24,
-     "crop": "390-57-section-tile.jpg",
+     "crop": "390-56-section-tile.jpg",
      "fix": "set every section after the hero to one screen or two (height: calc(var(--h,1) * 100vh)) and fit its content above --padb"
     }
    ],
@@ -1571,7 +1532,7 @@
   ]
  },
  "counts": {
-  "FAIL": 101,
+  "FAIL": 97,
   "WARN": 53
  },
  "checks": {
@@ -1636,7 +1597,7 @@
   "centre-axis": "WARN",
   "tilt": "FAIL",
   "contrast": "PASS",
-  "text-contrast": "FAIL",
+  "text-contrast": "PASS",
   "body-size": "PASS",
   "busy-ground": "PASS",
   "section-gaps": "WARN",
@@ -1706,7 +1667,7 @@
   "heading-order": "PASS",
   "tabindex": "PASS",
   "focus-ring": "PASS",
-  "focus-visible": "FAIL",
+  "focus-visible": "PASS",
   "focus-hidden": "PASS",
   "skip-link": "WARN",
   "menu-toggle": "PASS",
